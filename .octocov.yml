@@ -5,7 +5,8 @@ coverage:
     - coverage.xml
 codeToTestRatio:
   code:
-    - "**/*.py"
+    - "sympy_reading/**/*.py"
+    - "!sympy_reading/_version.py"
   test:
     - "tests/**/*.py"
 testExecutionTime:
